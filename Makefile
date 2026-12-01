@@ -3,7 +3,7 @@
 # --- Local (single combo) ---
 # Usage: make start-local/lighthouse-lodestar
 # Override the Charon image tag with CHARON_VERSION=<tag>.
-CHARON_VERSION ?= v2.0.0-rc3
+CHARON_VERSION ?= v2.0.0-rc4
 
 start-local/%:
 	CHARON_VERSION="$(CHARON_VERSION)" \

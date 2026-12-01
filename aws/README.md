@@ -21,7 +21,7 @@ pip install -r requirements.txt
 The simplest way to launch is via the Makefile wrapper:
 
 ```bash
-export CHARON_VERSION=v2.0.0-rc3
+export CHARON_VERSION=v2.0.0-rc4
 export PROMETHEUS_REMOTE_WRITE_TOKEN=<token>
 make start-aws
 ```

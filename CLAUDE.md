@@ -20,7 +20,7 @@ make clean
 
 ### AWS fleet testing
 ```bash
-export CHARON_VERSION=v2.0.0-rc3
+export CHARON_VERSION=v2.0.0-rc4
 export PROMETHEUS_REMOTE_WRITE_TOKEN=<token>
 make start-aws                           # all 36 combos
 make stop-aws

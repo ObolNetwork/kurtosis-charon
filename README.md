@@ -38,7 +38,7 @@ make status-local
 Launch all 36 combos on EC2 (one instance per combo):
 
 ```bash
-export CHARON_VERSION=v2.0.0-rc3
+export CHARON_VERSION=v2.0.0-rc4
 export PROMETHEUS_REMOTE_WRITE_TOKEN=<your-token>
 make start-aws
 ```
