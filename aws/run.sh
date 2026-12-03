@@ -14,7 +14,7 @@ if [ -z "${PROMETHEUS_REMOTE_WRITE_TOKEN:-}" ]; then
   exit 1
 fi
 
-CHARON_VERSION="${CHARON_VERSION:-v2.0.0-rc4}"
+CHARON_VERSION="${CHARON_VERSION:-v2.0.0-rc5}"
 
 BRANCH="$(git branch --show-current)"
 LIFETIME="${LIFETIME:-60m}"
