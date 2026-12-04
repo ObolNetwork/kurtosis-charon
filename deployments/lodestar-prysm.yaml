@@ -1,6 +1,6 @@
 participants:
   - el_type: geth
-    el_image: ethereum/client-go:v1.17.10
+    el_image: ethereum/client-go:v1.17.11
     cl_type: lodestar
     cl_image: chainsafe/lodestar:v2.0.0
     # The Prysm VC sends no sync committee subscriptions, so no beacon node here joins the sync
@@ -9,12 +9,12 @@ participants:
       - --network.allowPublishToZeroPeers
     use_separate_vc: true
     vc_type: prysm
-    vc_image: gcr.io/prysmaticlabs/prysm/validator:v7.3.2
+    vc_image: gcr.io/prysmaticlabs/prysm/validator:v7.3.3
     count: 2
     supernode: true
 
   - el_type: geth
-    el_image: ethereum/client-go:v1.17.10
+    el_image: ethereum/client-go:v1.17.11
     cl_type: lodestar
     cl_image: chainsafe/lodestar:v2.0.0
     # The Prysm VC sends no sync committee subscriptions, so no beacon node here joins the sync
@@ -28,7 +28,7 @@ participants:
     charon_node_count: 4
     charon_params:
       charon_vc: prysm
-      charon_vc_image: gcr.io/prysmaticlabs/prysm/validator:v7.3.2
+      charon_vc_image: gcr.io/prysmaticlabs/prysm/validator:v7.3.3
       # Direct gloas builder: the DV participant's buildoor.
       builder_urls:
         - http://buildoor-lodestar-geth-3:8080
