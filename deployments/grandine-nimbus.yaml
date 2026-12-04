@@ -1,6 +1,6 @@
 participants:
   - el_type: geth
-    el_image: ethereum/client-go:v1.17.10
+    el_image: ethereum/client-go:v1.17.11
     cl_type: grandine
     cl_image: sifrai/grandine:3.0.0-rc.4
     use_separate_vc: true
@@ -10,7 +10,7 @@ participants:
     supernode: true
 
   - el_type: geth
-    el_image: ethereum/client-go:v1.17.10
+    el_image: ethereum/client-go:v1.17.11
     cl_type: grandine
     cl_image: sifrai/grandine:3.0.0-rc.4
     supernode: true
